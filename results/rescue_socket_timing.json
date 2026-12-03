@@ -1,0 +1,72 @@
+{
+  "clock": "time.perf_counter_ns, latency includes clock overhead",
+  "scope": "Unix-stream round trips include framing, worker and custody sync. Replay epoch includes Python event processing and repeated-receipt probes.",
+  "percentiles": {
+    "configure": {
+      "samples": 1,
+      "p50_us": 812434.833,
+      "p95_us": 812434.833,
+      "p99_us": 812434.833
+    },
+    "start": {
+      "samples": 306,
+      "p50_us": 40.208,
+      "p95_us": 56.709,
+      "p99_us": 74.958
+    },
+    "reserve": {
+      "samples": 976,
+      "p50_us": 31.417,
+      "p95_us": 45.75,
+      "p99_us": 70.25
+    },
+    "terminal": {
+      "samples": 918,
+      "p50_us": 12.959,
+      "p95_us": 44.5,
+      "p99_us": 55.917
+    },
+    "epoch": {
+      "samples": 4864,
+      "p50_us": 12.208,
+      "p95_us": 41.333,
+      "p99_us": 60.584
+    },
+    "slice": {
+      "samples": 455,
+      "p50_us": 13.709,
+      "p95_us": 185.583,
+      "p99_us": 198.5
+    },
+    "prefix": {
+      "samples": 91,
+      "p50_us": 57.25,
+      "p95_us": 105.125,
+      "p99_us": 329.541
+    },
+    "dispatch": {
+      "samples": 79,
+      "p50_us": 13.375,
+      "p95_us": 17.625,
+      "p99_us": 42.542
+    },
+    "whole_replay_epoch": {
+      "samples": 75,
+      "p50_us": 3094.167,
+      "p95_us": 6624.959,
+      "p99_us": 8701.542
+    },
+    "audit": {
+      "samples": 1530,
+      "p50_us": 12.209,
+      "p95_us": 41.625,
+      "p99_us": 51.958
+    },
+    "clock_overhead": {
+      "samples": 12000,
+      "p50_us": 0.042,
+      "p95_us": 0.083,
+      "p99_us": 0.083
+    }
+  }
+}

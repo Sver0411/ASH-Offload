@@ -1,0 +1,419 @@
+{
+  "equal_information_rescue": {
+    "devices": 12,
+    "hidden_placements": 66,
+    "adaptive_timely": 12,
+    "one_shot_upper": "683/66",
+    "singleton_upper": 7,
+    "paid_wire_bytes": 15120,
+    "energy_uj": 128052,
+    "completion_bound_us": 282120,
+    "arrival_window_tokens_us": [
+      12960,
+      2160
+    ],
+    "implemented_one_shot_upper": "683/66",
+    "implemented_finish_us": 287816,
+    "implemented_wire_bytes": 15216,
+    "implemented_energy_uj": 128484,
+    "deadline_slack_us": 12184,
+    "atomic_launch_and_cross_model_hold_checked": true
+  },
+  "risk_reachable_graphs": [
+    {
+      "alpha_ppm": 0,
+      "pending_cap": 0,
+      "states": 1,
+      "edges": 0,
+      "refusals": 0,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 0,
+      "pending_cap": 1,
+      "states": 7,
+      "edges": 12,
+      "refusals": 8,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 0,
+      "pending_cap": 2,
+      "states": 18,
+      "edges": 46,
+      "refusals": 28,
+      "non_fifo_audits": 8
+    },
+    {
+      "alpha_ppm": 250000,
+      "pending_cap": 0,
+      "states": 1,
+      "edges": 0,
+      "refusals": 0,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 250000,
+      "pending_cap": 1,
+      "states": 18,
+      "edges": 28,
+      "refusals": 23,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 250000,
+      "pending_cap": 2,
+      "states": 47,
+      "edges": 110,
+      "refusals": 81,
+      "non_fifo_audits": 20
+    },
+    {
+      "alpha_ppm": 1000000,
+      "pending_cap": 0,
+      "states": 1,
+      "edges": 0,
+      "refusals": 0,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 1000000,
+      "pending_cap": 1,
+      "states": 3,
+      "edges": 8,
+      "refusals": 1,
+      "non_fifo_audits": 0
+    },
+    {
+      "alpha_ppm": 1000000,
+      "pending_cap": 2,
+      "states": 7,
+      "edges": 28,
+      "refusals": 3,
+      "non_fifo_audits": 4
+    }
+  ],
+  "shift_and_abstention": {
+    "windows_checked": 7260,
+    "shifted_offers": 120,
+    "shifted_accepted": 35,
+    "synchronous_all_wrong_admissions": 4,
+    "correct_recovery_offers_declined": 500
+  },
+  "risk_to_timely_yield": {
+    "offered": 64,
+    "timely_coarse_correct": 60,
+    "rich_timely_upper_limit": 32,
+    "coarse_timely_lower_bound": "10133/200"
+  },
+  "grant_optimality_and_index_scope": {
+    "batch_price_cases": 240,
+    "rested_chain_subsidy_cases": 3456,
+    "unequal_work_example": {
+      "gain": [
+        6,
+        10
+      ],
+      "air": [
+        2,
+        5
+      ],
+      "q": 1,
+      "maximum_surplus_arm": 1,
+      "maximum_ratio_arm": 0
+    },
+    "chain_counterexample": {
+      "rewards": [
+        -1,
+        6
+      ],
+      "one_step": -1,
+      "full_chain": "5/2"
+    }
+  },
+  "resource_drift": {
+    "scalar_drift_cases": 378,
+    "finite_prefixes": 2048,
+    "one_grant_optimum": 2,
+    "B": 3,
+    "slater_epsilon": 1,
+    "finite_runs": [
+      {
+        "v": 1,
+        "horizon": 512,
+        "penalty": 3.0,
+        "mean_backlog": 1.5,
+        "terminal_energy_debts": [
+          0,
+          0
+        ]
+      },
+      {
+        "v": 2,
+        "horizon": 512,
+        "penalty": 2.0,
+        "mean_backlog": 2.994140625,
+        "terminal_energy_debts": [
+          0,
+          1
+        ]
+      },
+      {
+        "v": 8,
+        "horizon": 512,
+        "penalty": 2.0,
+        "mean_backlog": 2.994140625,
+        "terminal_energy_debts": [
+          0,
+          1
+        ]
+      },
+      {
+        "v": 32,
+        "horizon": 512,
+        "penalty": 2.0,
+        "mean_backlog": 2.994140625,
+        "terminal_energy_debts": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "synchronized_surge": {
+    "prefix_surplus": {
+      "0": {
+        "clear": 263040,
+        "busy": 233040
+      },
+      "1": {
+        "clear": 28320,
+        "busy": -1680
+      },
+      "2": {
+        "clear": -6720,
+        "busy": -60720
+      }
+    },
+    "grant_air_units": 5,
+    "coupled_yield": "61/64",
+    "coupled_mean_extra_slices": "1/4",
+    "coupled_p99_ms": 186,
+    "blind_masks": [
+      {
+        "mask": [
+          0,
+          0
+        ],
+        "yield_fraction": "15/16",
+        "extra_slices": "0",
+        "p99_ms": 111
+      },
+      {
+        "mask": [
+          0,
+          1
+        ],
+        "yield_fraction": "19/32",
+        "extra_slices": "1/2",
+        "p99_ms": 486
+      },
+      {
+        "mask": [
+          1,
+          0
+        ],
+        "yield_fraction": "19/32",
+        "extra_slices": "1/2",
+        "p99_ms": 450
+      },
+      {
+        "mask": [
+          1,
+          1
+        ],
+        "yield_fraction": "1/4",
+        "extra_slices": "1",
+        "p99_ms": 486
+      }
+    ],
+    "blind_half_split_hard_placements": 1960
+  },
+  "paired_physical_witness": {
+    "episode_response_us": {
+      "tight": {
+        "ASH-Offload-B": [
+          198800,
+          234800
+        ],
+        "Always-Local-MCU": [
+          33000,
+          33000
+        ],
+        "Always-Edge-Heavy": [
+          537900,
+          860400
+        ],
+        "Static-Confidence-Exit": [
+          231900,
+          394400
+        ],
+        "Online-Conformal-NoQueue": [
+          391900,
+          714400
+        ],
+        "Lyapunov-NoConformal": [
+          391900,
+          714400
+        ],
+        "Greedy-Energy-Min": [
+          151900,
+          234400
+        ],
+        "Static-Split-50": [
+          33000,
+          537900
+        ],
+        "Hindsight-Oracle": [
+          151900,
+          234400
+        ]
+      },
+      "loose": {
+        "ASH-Offload-B": [
+          167182,
+          203182
+        ],
+        "Always-Local-MCU": [
+          33000,
+          33000
+        ],
+        "Always-Edge-Heavy": [
+          316182,
+          498182
+        ],
+        "Static-Confidence-Exit": [
+          120182,
+          170964
+        ],
+        "Online-Conformal-NoQueue": [
+          170182,
+          270964
+        ],
+        "Lyapunov-NoConformal": [
+          170182,
+          270964
+        ],
+        "Greedy-Energy-Min": [
+          95182,
+          131182
+        ],
+        "Static-Split-50": [
+          33000,
+          316182
+        ],
+        "Hindsight-Oracle": [
+          120182,
+          170964
+        ]
+      }
+    },
+    "pooled": {
+      "ASH-Offload-B": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 4,
+        "p99_us": 234800,
+        "above_candidate_p99": 0,
+        "energy_uj": 44838,
+        "bytes": 6336
+      },
+      "Always-Local-MCU": {
+        "frames": 4,
+        "eventual": 0,
+        "timely": 0,
+        "p99_us": 33000,
+        "above_candidate_p99": 0,
+        "energy_uj": 34848,
+        "bytes": 0
+      },
+      "Always-Edge-Heavy": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 0,
+        "p99_us": 860400,
+        "above_candidate_p99": 4,
+        "energy_uj": 54576,
+        "bytes": 16512
+      },
+      "Static-Confidence-Exit": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 3,
+        "p99_us": 394400,
+        "above_candidate_p99": 1,
+        "energy_uj": 45744,
+        "bytes": 8320
+      },
+      "Online-Conformal-NoQueue": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 2,
+        "p99_us": 714400,
+        "above_candidate_p99": 3,
+        "energy_uj": 54576,
+        "bytes": 16512
+      },
+      "Lyapunov-NoConformal": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 2,
+        "p99_us": 714400,
+        "above_candidate_p99": 3,
+        "energy_uj": 54576,
+        "bytes": 16512
+      },
+      "Greedy-Energy-Min": {
+        "frames": 4,
+        "eventual": 2,
+        "timely": 2,
+        "p99_us": 234400,
+        "above_candidate_p99": 0,
+        "energy_uj": 41508,
+        "bytes": 4224
+      },
+      "Static-Split-50": {
+        "frames": 4,
+        "eventual": 2,
+        "timely": 0,
+        "p99_us": 537900,
+        "above_candidate_p99": 2,
+        "energy_uj": 44712,
+        "bytes": 8256
+      },
+      "Hindsight-Oracle": {
+        "frames": 4,
+        "eventual": 4,
+        "timely": 4,
+        "p99_us": 234400,
+        "above_candidate_p99": 0,
+        "energy_uj": 43626,
+        "bytes": 6272
+      }
+    },
+    "optimal_baseline_mix": {
+      "Greedy-Energy-Min": "24/25",
+      "Static-Confidence-Exit": "1/25"
+    },
+    "optimal_mix_timely": "51/100",
+    "candidate_minus_mix_timely": "49/100",
+    "mixture_energy_uj_per_four": "1041936/25",
+    "mixture_bytes_per_four": "109696/25"
+  },
+  "violations": 0,
+  "release_risk": {
+    "accepted_labels": 149434,
+    "distinct_ledger_time_cuts": 149434,
+    "empty_ledgers": 17
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "outage": {
+    "packet": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      188000,
+      188400,
+      455000,
+      1080,
+      950,
+      1546,
+      7064,
+      0,
+      1546,
+      950
+    ],
+    "fallback": [
+      1,
+      1,
+      155000,
+      455000,
+      "early_draft",
+      0,
+      0,
+      1,
+      1,
+      10294,
+      998,
+      998,
+      0,
+      ""
+    ],
+    "gpu_canceled_us": 36000
+  },
+  "feedback": {
+    "missing": [
+      [
+        1,
+        "early_draft"
+      ]
+    ],
+    "duplicates": 15,
+    "charged_backhaul_bytes": 480
+  },
+  "rejected_mutations": [
+    "all_bank_evidence",
+    "empty_settlements",
+    "missing_ledger",
+    "duplicate_reserve",
+    "miskeyed_reserve",
+    "canceled_elected",
+    "swapped_branch"
+  ],
+  "strict_isolated_abstentions": 15,
+  "strict_withheld_sample": [
+    [
+      1,
+      0,
+      1,
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      11,
+      0,
+      1,
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      13,
+      0,
+      1,
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "crop_counterexample": {
+    "device": 0,
+    "branch": "early_draft",
+    "alpha": 100,
+    "initial_cash": 100,
+    "inherited_target_reserves": 0,
+    "inherited_external_reserves": 1,
+    "external_correct_credit": 1000,
+    "external_cancel_credit": 0,
+    "accepted": 1,
+    "known_wrong": 1,
+    "unresolved": 0,
+    "error_bound": 1
+  },
+  "exhaustive_bank_histories": 98304,
+  "rotating_opportunities": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4,
+    "10": 4,
+    "11": 4
+  },
+  "regimes": {
+    "permanent_isolation": {
+      "ASH-Offload-B-Rescue": {
+        "before": {
+          "offers": 27,
+          "accepted": 27,
+          "correct": 24
+        },
+        "during": {
+          "offers": 27,
+          "accepted": 27,
+          "correct": 22
+        },
+        "after": {
+          "offers": 40,
+          "accepted": 40,
+          "correct": 35
+        }
+      },
+      "Rescue-Risk10": {
+        "before": {
+          "offers": 27,
+          "accepted": 20,
+          "correct": 19
+        },
+        "during": {
+          "offers": 27,
+          "accepted": 7,
+          "correct": 6
+        },
+        "after": {
+          "offers": 40,
+          "accepted": 7,
+          "correct": 6
+        }
+      }
+    },
+    "confident_label_shift": {
+      "ASH-Offload-B-Rescue": {
+        "before": {
+          "offers": 23,
+          "accepted": 23,
+          "correct": 22
+        },
+        "during": {
+          "offers": 28,
+          "accepted": 28,
+          "correct": 1
+        },
+        "after": {
+          "offers": 31,
+          "accepted": 31,
+          "correct": 27
+        }
+      },
+      "Rescue-Risk10": {
+        "before": {
+          "offers": 23,
+          "accepted": 17,
+          "correct": 16
+        },
+        "during": {
+          "offers": 28,
+          "accepted": 18,
+          "correct": 0
+        },
+        "after": {
+          "offers": 31,
+          "accepted": 13,
+          "correct": 11
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "allocation": {
+    "allocator_transient": {
+      "bytes": 357,
+      "calls": 7
+    },
+    "hot_loop_allocation": {
+      "bytes": 0,
+      "calls": 0
+    },
+    "warmup_allocation": {
+      "bytes": 0,
+      "calls": 0
+    }
+  },
+  "compatibility_parity": {
+    "accepted": 1849,
+    "counts": {
+      "affine_logits": 300,
+      "compression_choice": 6000,
+      "energy_debt": 6000,
+      "feedback_state": 1849,
+      "gate_and_margin": 6000,
+      "node_decisions": 20430,
+      "packed_payload": 42,
+      "queue_update": 1004,
+      "scheduler_slots": 180,
+      "streamed_payload": 15
+    },
+    "escalated": 4151,
+    "matched_output_sha256": "b4414ef8085455e29de0ad42de7836223878a5bd65d53f1569f181d5c6ca4ae0",
+    "passed": true,
+    "seed": 733107
+  },
+  "esp32s3": {
+    "available": true,
+    "cflags": [
+      "-std=c11",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-ffreestanding",
+      "-fstack-usage"
+    ],
+    "classes_in_timed_profile": 8,
+    "code_and_literals_bytes": 5244,
+    "compiler": "xtensa-esp-elf-gcc (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+    "controller_ram_plus_stack_bytes": 616,
+    "driver": "xtensa-esp32s3-elf-gcc",
+    "excluded": [
+      "network/driver and upstream extractor storage",
+      "RTOS/ISR stacks",
+      "caller model weights and input capture buffers"
+    ],
+    "feature_chunk_values": 256,
+    "model_flash_bytes_if_stored": 2080,
+    "objects": [
+      {
+        "code_and_literals_bytes": 1100,
+        "file_bytes": 4980,
+        "path": "native/build/esp32s3/tier0_mcu.o",
+        "sections_bytes": {
+          ".bss": 0,
+          ".comment": 48,
+          ".data": 0,
+          ".literal": 28,
+          ".text": 1072,
+          ".xt.lit": 8,
+          ".xt.prop": 756,
+          ".xtensa.info": 56
+        },
+        "sha256": "9d6a4b2af1296ac6ff7c27fc0a3ff14061eaa12d7a03a2f500cfe6336bb8881f",
+        "static_ram_bytes": 0,
+        "undefined_symbols": []
+      },
+      {
+        "code_and_literals_bytes": 954,
+        "file_bytes": 4552,
+        "path": "native/build/esp32s3/progressive.o",
+        "sections_bytes": {
+          ".bss": 0,
+          ".comment": 48,
+          ".data": 0,
+          ".literal": 40,
+          ".rodata": 12,
+          ".text": 902,
+          ".xt.lit": 8,
+          ".xt.prop": 636,
+          ".xtensa.info": 56
+        },
+        "sha256": "849b672b0e32647d9e8f6e05f38449f58eac6ba697ea13845cba78a22fcb27d0",
+        "static_ram_bytes": 0,
+        "undefined_symbols": []
+      },
+      {
+        "code_and_literals_bytes": 3002,
+        "file_bytes": 7556,
+        "path": "native/build/esp32s3/rescue_mcu.o",
+        "sections_bytes": {
+          ".bss": 0,
+          ".comment": 48,
+          ".data": 0,
+          ".literal": 68,
+          ".text": 2934,
+          ".xt.lit": 8,
+          ".xt.prop": 780,
+          ".xtensa.info": 56
+        },
+        "sha256": "7537760235a4dce150606f7512e82dbf2aff7f2c2ea830da01f43dd9a0774977",
+        "static_ram_bytes": 0,
+        "undefined_symbols": []
+      },
+      {
+        "code_and_literals_bytes": 232,
+        "file_bytes": 2216,
+        "path": "native/build/esp32s3/mcu_profile.o",
+        "sections_bytes": {
+          ".bss": 488,
+          ".comment": 48,
+          ".data": 0,
+          ".literal": 16,
+          ".text": 216,
+          ".xt.lit": 8,
+          ".xt.prop": 168,
+          ".xtensa.info": 56
+        },
+        "sha256": "bc23895f3c136766b6fda78ecb136810b1c1d2f00f0c9d4b5ac4e8066661edd2",
+        "static_ram_bytes": 488,
+        "undefined_symbols": [
+          "ash_affine_i8",
+          "ash_mcu_gate",
+          "pw_activate",
+          "pw_gain",
+          "pw_pack_slice"
+        ]
+      },
+      {
+        "code_and_literals_bytes": 5244,
+        "file_bytes": 16072,
+        "path": "native/build/esp32s3/ash_mcu_profile.o",
+        "sections_bytes": {
+          ".bss": 488,
+          ".comment": 192,
+          ".data": 0,
+          ".rodata": 12,
+          ".text": 5232,
+          ".xt.lit": 32,
+          ".xt.prop": 2340,
+          ".xtensa.info": 56
+        },
+        "sha256": "20b1a90b550ce1871ae1776565f7c1c0e79d54b3f1dfaf82450a2e2cd2a2169e",
+        "static_ram_bytes": 488,
+        "undefined_symbols": []
+      }
+    ],
+    "profile_max_direct_call_stack_bytes": 128,
+    "scope": "ESP32-S3 linkable controller profile, no board execution",
+    "stack_frames_bytes": {
+      "ash_affine_i8": 64,
+      "ash_dual_choose": 96,
+      "ash_epoch_apply": 32,
+      "ash_epoch_pack": 32,
+      "ash_epoch_read": 32,
+      "ash_escrow": 32,
+      "ash_mcu_charge": 32,
+      "ash_mcu_feedback": 32,
+      "ash_mcu_gate": 32,
+      "ash_mcu_init": 32,
+      "ash_pack_i8": 48,
+      "ash_rescue_value": 32,
+      "ash_select_compression": 64,
+      "ash_spend": 32,
+      "ash_ticket": 32,
+      "pw_activate": 32,
+      "pw_eligible": 32,
+      "pw_forecast": 32,
+      "pw_gain": 32,
+      "pw_heavy_forecast": 32,
+      "pw_pack_slice": 48,
+      "pw_profile_process": 64,
+      "pw_project_margin": 32
+    },
+    "static_ram_bytes": 488,
+    "target": "xtensa-esp-elf"
+  },
+  "evaluation_replay": {
+    "compared": [
+      "complete metrics",
+      "trajectories",
+      "risk ledgers",
+      "serialized frame and slice evidence"
+    ],
+    "episodes": [
+      {
+        "frame_sha256": "6169a4181cf6ff8b65fd17a75e20cc3b6ec706f9a6fc3eb1b762ba27671556ba",
+        "frames": 82,
+        "scenario": "nominal",
+        "seed": 17,
+        "slice_sha256": "95b12e56ffd1d0fa7eaa308e1dde71dc3e46790aca9daebe1f66da0821c16855",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "fdd5dc9f262210f91353c14100e2b53fd77a8ac655b61dcea953583e1e4ad34a",
+        "frames": 115,
+        "scenario": "surge",
+        "seed": 17,
+        "slice_sha256": "8bcab46c4a1194ec90170b590e126ee30a14caf353138481c3ea3869e4d8343d",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "5e7589cac7b903987a0ead76a89f1bee36b9efb6c84bacbc74f94a8b2b912cdc",
+        "frames": 89,
+        "scenario": "fade",
+        "seed": 17,
+        "slice_sha256": "82662a6f2f52e73778555672e20ff0862f37dfd852ca7ce836b772f0d6fd6f88",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "5568b55ddb0e34ee938536c407c065926a4638dd65ee24f7cd031c02c83a9461",
+        "frames": 492,
+        "scenario": "high_fanin",
+        "seed": 17,
+        "slice_sha256": "fcc03d0eb240d08939160e3efd5d8577a74b6ca14b1119a83c0df6d32534b537",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "6c82b14ce7a162ab8564dd6e4adff291ce300b6b87efe9380693f7df977190fe",
+        "frames": 241,
+        "scenario": "all_heavy_overload",
+        "seed": 17,
+        "slice_sha256": "fb7ba31e5876043c0354110527d16f7c3d583d2aa13152d9356449aaa437dbe8",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "951375687494ae1b2b451d80075d055f828cc558ba5d6c839251667320fc8615",
+        "frames": 83,
+        "scenario": "zero_bandwidth",
+        "seed": 17,
+        "slice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "abf92b8063a5241bf1e87a80b797c4014abca5bf18087ef5915dc15d6d8b6be3",
+        "frames": 96,
+        "scenario": "pi5_sensitivity",
+        "seed": 17,
+        "slice_sha256": "f9de4483d85ac9d4ba0d4359ea67af254613ddd785245d56c053cce34863ac52",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "5d3ca033b57e49741d6b8299626629641ad0d8fe155708b219571e7f6e9524fb",
+        "frames": 80,
+        "scenario": "digits_replay",
+        "seed": 17,
+        "slice_sha256": "6d678538001154871f48c7e45022fb2e2c75ad93222c392455f0190d35659bab",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "4e97a49ef0369e503c3dc393e681e308c9d687ae59918926bdb7ff295c8189b4",
+        "frames": 93,
+        "scenario": "permanent_isolation",
+        "seed": 17,
+        "slice_sha256": "756765a96e0947938bdc8a54b48491c9d54cf4bfd960160e0cbf88bac69aac28",
+        "slots": 90
+      },
+      {
+        "frame_sha256": "7fcd6ca3b45fd368a17d134c8c66125764b17834cb2b71a03be3784097bd2119",
+        "frames": 91,
+        "scenario": "confident_label_shift",
+        "seed": 17,
+        "slice_sha256": "1c7a6d3664e93fe8443a61bf54c78c333f784ff32e02f70a4ca76c41637efcd7",
+        "slots": 90
+      }
+    ],
+    "passed": true
+  },
+  "host_objects": [
+    {
+      "file_bytes": 2752,
+      "path": "native/build/tier0_mcu.o",
+      "sections_bytes": {
+        "__TEXT, __text": 2184
+      },
+      "sha256": "724866c6632d2a5ae2c0d70c4a36200fb5bac91980cecc235d87f80dd9bbc7d4",
+      "undefined_symbols": []
+    },
+    {
+      "file_bytes": 1984,
+      "path": "native/build/progressive.o",
+      "sections_bytes": {
+        "__TEXT, __const": 11,
+        "__TEXT, __text": 1108
+      },
+      "sha256": "1eab1ed7ca17c2cf654513203b0779124e8e0a16f3b91bf805d1f55e578ddc22",
+      "undefined_symbols": []
+    },
+    {
+      "file_bytes": 2160,
+      "path": "native/build/gateway_sched.o",
+      "sections_bytes": {
+        "__LD, __compact_unwind": 128,
+        "__TEXT, __text": 1388
+      },
+      "sha256": "81923bb58504f9bfc9c96c0a604d5763289b9d906b7d8bbca3b94b553078cb4c",
+      "undefined_symbols": [
+        "_pw_gain"
+      ]
+    },
+    {
+      "file_bytes": 992,
+      "path": "native/build/mcu_profile.o",
+      "sections_bytes": {
+        "__TEXT, __text": 360
+      },
+      "sha256": "158adf36fe4252ca242d80be23b88a868cbd257fed3d18fc35db721eea5026a8",
+      "undefined_symbols": [
+        "_ash_affine_i8",
+        "_ash_mcu_gate",
+        "_pw_activate",
+        "_pw_gain",
+        "_pw_pack_slice"
+      ]
+    },
+    {
+      "file_bytes": 3088,
+      "path": "native/build/rescue_mcu.o",
+      "sections_bytes": {
+        "__TEXT, __text": 2500
+      },
+      "sha256": "78e0fb9b10901f01f206d4012310601fa406c9a48e4544dd9cb893decca36de1",
+      "undefined_symbols": []
+    },
+    {
+      "file_bytes": 1352,
+      "path": "native/build/rescue_gateway.o",
+      "sections_bytes": {
+        "__LD, __compact_unwind": 64,
+        "__TEXT, __text": 632
+      },
+      "sha256": "97b2f25e5629842270b8091d437a6d78c6421c503f0085f658f73c1cbc9105ee",
+      "undefined_symbols": [
+        "___stack_chk_fail",
+        "___stack_chk_guard"
+      ]
+    }
+  ],
+  "parity": {
+    "counts": {
+      "admission": 5000,
+      "boundary": 8,
+      "forecast": 18432,
+      "gain": 5000,
+      "gate": 5000,
+      "heavy_forecast": 4608,
+      "incremental_wire": 36,
+      "price_and_schedule": 120,
+      "projected_margin": 768,
+      "radio_grant": 720,
+      "risk": 5000,
+      "streamed_wire": 36
+    },
+    "matched_output_sha256": "5976351ec204ae52f72aae71eca408a5ba6c8d35a6132063d88a285997c7d276",
+    "passed": true,
+    "seed": 84513
+  },
+  "timing_record": "native.json"
+}

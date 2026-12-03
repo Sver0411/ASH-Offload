@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "seed_scenario_cells": 96,
+  "matching_rows": {
+    "runs.csv": 96,
+    "trajectories.csv": 4320,
+    "audit.csv": 4032,
+    "evidence.csv.gz": 97087,
+    "slices.csv.gz": 59063
+  },
+  "combined_cell_digests_sha256": "b4a4d737230ecedd52a340a2e9882ee6560a53e13d7d6e07a11b1378b4304191",
+  "scope": "Native forecasts, gain, gate, feedback, activation and grant decisions driving the shared event simulator"
+}

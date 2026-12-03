@@ -1,0 +1,32 @@
+{
+  "source": "shared track4_ash_offload/results/runs.csv, four common regimes, seeds 0..23, 450 slots",
+  "fields": [
+    "scenario",
+    "seed",
+    "policy",
+    "nodes",
+    "duration_ms",
+    "frames",
+    "completed",
+    "correct",
+    "timely_correct",
+    "deadline_misses",
+    "abstentions",
+    "drops",
+    "local_n",
+    "local_errors",
+    "tier1_n",
+    "tier1_errors",
+    "tier2_n",
+    "tier2_errors",
+    "energy_uj",
+    "total_uplink_bytes",
+    "uplink_bytes",
+    "gpu_used_ms",
+    "p50_ms",
+    "p95_ms",
+    "p99_ms"
+  ],
+  "baseline_seed_rows": 768,
+  "sha256": "e584e533ed0be7e53986e443a00647a0949edc69eb8d2070736c2d28303b5a2c"
+}

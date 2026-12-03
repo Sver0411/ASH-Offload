@@ -1,0 +1,70 @@
+{
+  "scenario": "surge",
+  "nodes": 4,
+  "seed_start": 200,
+  "seeds": 24,
+  "slots": 450,
+  "frames": 5223,
+  "candidate_p99_ms": 476.664,
+  "resamples": 8192,
+  "random_seed": 1313817669,
+  "interval": "paired whole-seed percentile bootstrap; fresh candidate P99, resource budget, baseline tail probabilities and optimal mixture in every draw",
+  "contrasts": [
+    {
+      "outcome": "correct",
+      "resource": "total_uplink_bytes",
+      "candidate": 0.7736932797242964,
+      "mixture_best": 0.7961803875041981,
+      "candidate_resource_per_frame": 2002.7478460654795,
+      "margin_pp": -2.248710777990163,
+      "ci_low_pp": -4.748113110487171,
+      "ci_high_pp": 1.5421495670226653,
+      "mixture_weights": {
+        "Always-Local-MCU": "877/6100",
+        "Lyapunov-NoConformal": "5223/6100"
+      }
+    },
+    {
+      "outcome": "timely_correct",
+      "resource": "total_uplink_bytes",
+      "candidate": 0.6923224200650967,
+      "mixture_best": 0.7466721907828866,
+      "candidate_resource_per_frame": 2002.7478460654795,
+      "margin_pp": -5.434977071778988,
+      "ci_low_pp": -7.834907061910273,
+      "ci_high_pp": -2.4348961463123757,
+      "mixture_weights": {
+        "Always-Local-MCU": "877/6100",
+        "Lyapunov-NoConformal": "5223/6100"
+      }
+    },
+    {
+      "outcome": "correct",
+      "resource": "energy_uj",
+      "candidate": 0.7736932797242964,
+      "mixture_best": 0.7961803875041981,
+      "candidate_resource_per_frame": 11909.816006126746,
+      "margin_pp": -2.248710777990163,
+      "ci_low_pp": -4.920587222618392,
+      "ci_high_pp": 1.5421495670226653,
+      "mixture_weights": {
+        "Always-Local-MCU": "877/6100",
+        "Lyapunov-NoConformal": "5223/6100"
+      }
+    },
+    {
+      "outcome": "timely_correct",
+      "resource": "energy_uj",
+      "candidate": 0.6923224200650967,
+      "mixture_best": 0.7466721907828866,
+      "candidate_resource_per_frame": 11909.816006126746,
+      "margin_pp": -5.434977071778988,
+      "ci_low_pp": -7.9593838933208225,
+      "ci_high_pp": -2.4348961463123757,
+      "mixture_weights": {
+        "Always-Local-MCU": "877/6100",
+        "Lyapunov-NoConformal": "5223/6100"
+      }
+    }
+  ]
+}

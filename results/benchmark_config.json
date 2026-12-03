@@ -1,0 +1,25 @@
+{
+  "slots": 450,
+  "seeds": 24,
+  "seed_start": 0,
+  "scenarios": [
+    "nominal",
+    "surge",
+    "fade",
+    "high_fanin"
+  ],
+  "policies": [
+    "ASH-Offload-B",
+    "Always-Local-MCU",
+    "Always-Edge-Heavy",
+    "Static-Confidence-Exit",
+    "Online-Conformal-NoQueue",
+    "Lyapunov-NoConformal",
+    "Greedy-Energy-Min",
+    "Static-Split-50",
+    "Hindsight-Oracle"
+  ],
+  "nodes": null,
+  "native": false,
+  "evidence": true
+}

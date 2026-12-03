@@ -1,0 +1,7 @@
+.venv/
+.venv
+.build/
+__pycache__/
+*.py[cod]
+.DS_Store
+native/build/

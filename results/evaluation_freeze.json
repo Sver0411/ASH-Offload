@@ -1,0 +1,185 @@
+{
+  "commitment_date_utc": "2026-12-03",
+  "comparator_sets": {
+    "deployment": [
+      "Always-Local",
+      "Always-Edge-Tier1",
+      "Always-Edge-Heavy",
+      "Online-Conformal-NoQueue",
+      "Lyapunov-NoConformal",
+      "Static-Confidence-Exit",
+      "Dual-NoAbstain",
+      "Greedy-Energy-Min",
+      "Static-Split-50",
+      "ASH-Offload-B"
+    ],
+    "full": [
+      "Rescue-RiskBypass",
+      "Rescue-Risk10",
+      "Certified-Local-Only",
+      "Rescue-Singleton",
+      "Rescue-OneShot",
+      "Progressive-Only",
+      "Batching-Only",
+      "Progressive+Batch",
+      "Online-Policy-Switch",
+      "Draft-AdaptiveOneShot",
+      "Draft-FixedPrice",
+      "Draft-Progressive-NoRisk",
+      "Draft-Progressive-Singleton",
+      "ASH-Offload-B",
+      "Always-Local",
+      "Always-Edge-Tier1",
+      "Always-Edge-Heavy",
+      "Online-Conformal-NoQueue",
+      "Lyapunov-NoConformal",
+      "Static-Confidence-Exit",
+      "Dual-NoAbstain",
+      "Greedy-Energy-Min",
+      "Static-Split-50",
+      "Always-Edge-Tier1-Guard10",
+      "Queue-Only-Guard10"
+    ]
+  },
+  "contrasts": [
+    "Always-Local",
+    "Training mixture"
+  ],
+  "fit": {
+    "deployment": {
+      "development": [
+        0.7600579174221164,
+        0.00590348642317864,
+        10850.0,
+        1563.8770180001534,
+        0.23056375920941602,
+        0.9906216766315324
+      ],
+      "development_resources": [
+        0.00590348642317864,
+        10850.0,
+        1563.8770180001534
+      ],
+      "development_slacks": [
+        0.00409651357682136,
+        150.0,
+        436.1229819998466
+      ],
+      "weights": {
+        "Always-Edge-Tier1": 0.09822953042111801,
+        "Dual-NoAbstain": 0.9017704695788817
+      }
+    },
+    "full": {
+      "development": [
+        0.8117154811715479,
+        0.0,
+        10782.335805756304,
+        1470.480537593508,
+        0.18828451882845182,
+        0.9999999999999997
+      ],
+      "development_resources": [
+        0.0,
+        10782.335805756304,
+        1470.480537593508
+      ],
+      "development_slacks": [
+        0.01,
+        217.66419424369633,
+        529.519462406492
+      ],
+      "weights": {
+        "Draft-Progressive-NoRisk": 0.9999999999999997
+      }
+    }
+  },
+  "fit_limits": [
+    0.009,
+    10850,
+    1920
+  ],
+  "fit_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023
+  ],
+  "holdout_seeds": [
+    430120,
+    430121,
+    430122,
+    430123,
+    430124,
+    430125,
+    430126,
+    430127,
+    430128,
+    430129,
+    430130,
+    430131,
+    430132,
+    430133,
+    430134,
+    430135,
+    430136,
+    430137,
+    430138,
+    430139,
+    430140,
+    430141,
+    430142,
+    430143
+  ],
+  "paired_family": "all published scenario/cohort comparisons",
+  "resource_limits": [
+    0.01,
+    11000,
+    2000
+  ],
+  "schema": 1,
+  "source_data_sha256": {
+    "data/digit_heads.json": "d4e29943dbec9d5e22ab9fac80c2afea93fe40359d7512151870d1164e780e3d",
+    "data/digits.csv.gz": "09f66e6debdee2cd2b5ae59e0d6abbb73fc2b0e0185d2e1957e9ebb51e23aa22",
+    "data/digits_replay.csv": "5dc895e6ce783002f43c668b2f69b6d15eb60c3d79563cf3b39ec971e74999d4",
+    "docs/FINAL_EVALUATION.md": "a98e936678463d31458a491ec5ab3d1b727f5e6d742d6fd4064321504f95583d",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/baselines.py": "b8cad8f78e3020e870c75a2512b0ace28e2455f64fb19a4ed57d2a79ffab2fd8",
+    "experiments/charges.py": "7ae962c6a93fefe1fce9ecd381bc0e09b4f0afbdadaf430905cb0959acbea2a2",
+    "experiments/controller.py": "cd26286de6bf563194a840f090a6acba6b7560ea7f6083c26827029b32f85bb3",
+    "experiments/deployment_lp.py": "069556c22d9d931259c0af3ecdffbe6e5bb415a2d03efc4bcdb7c50f0fe667d3",
+    "experiments/dual.py": "bb524d0b0092b7dc04e6c7b7d1cc4df3ced1609bc6748ceed0afbf03ce654cb8",
+    "experiments/grants.py": "8afc31e5cba5cbe016343a1fe6004be9d978f185a62f528ea4755b249a8a0eab",
+    "experiments/index.py": "a81e363359fa570923332e983aa69cb0766e118c5f55160169065be671c9d34a",
+    "experiments/native_abi.py": "b1344247688da2c88a328997d53f9a82658cc84f1daf95ca3f9564e1ab8c596e",
+    "experiments/profiles.py": "69dcb2d9e8ca5c2b1395131e0a001492721bdfe949698e1dee6925bb9f7c12f8",
+    "experiments/progressive.py": "2895324755b0b9be4eb4aa8b54f483e900073b47cc5d42d1f0925de1e2f84f07",
+    "experiments/rescue.py": "69230b5104ad9516552a9774f5e98a844fc751589034cd5b020310108b868661",
+    "experiments/rescue_calibration.py": "cd855ffa6a6aeea5b668575e74c886a4f6c9a649a9cc973702d4e736dd8ba26a",
+    "experiments/rescue_kernel.py": "925f4a7d17321937a93c2ce421c8eca7fb2779dd03379caabc3ee975c4f7fce5",
+    "experiments/rescue_native.py": "4046ddecb1624f0bfc8c4e8486b66a00fa50acb519e2599d1d28035488c42381",
+    "scripts/rescue_bound.py": "53dee7121c5caa38b58ca42b5b063a146c8f4242a8ebb879a6f08bc4c00390aa",
+    "scripts/rescue_evidence.py": "b3f7337aef2617c995dd083d23cb1fb24992c89e34ab039e2a5380aaede6d946",
+    "scripts/run_rescue.py": "506c524c327c6078d74c480ecd81bd6ed8ba5fe0ec1aff58ffb4c90992495e13"
+  }
+}
